@@ -3,8 +3,9 @@ This page aims to document all the features that were in Slime but are not (yet)
 ## Features in Slime missing from nrepl.el
 
 * `eval-in-emacs`
-* add me...
+* inspector
+* tracing
 
 ## Features in nrepl.el missing from Slime
 
-* add me...
+* ido-enhanced M-.
