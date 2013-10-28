@@ -1,1 +1,1 @@
-Welcome to the nrepl.el wiki!
+Welcome to the CIDER wiki!
