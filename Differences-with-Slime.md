@@ -3,9 +3,4 @@ This page aims to document all the features that were in SLIME but are not (yet)
 ## Features in SLIME missing from CIDER
 
 * `eval-in-emacs`
-* inspector
 * tracing
-
-## Features in CIDER missing from SLIME
-
-* ido-enhanced M-.
