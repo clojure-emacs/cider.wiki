@@ -1,5 +1,13 @@
 The canonical way to install cider is using `package.el`, but you can choose other possibilities available for your emacs/operating system.
 
+- [Prerequisites](#prerequisites)
+- [Via package.el](#via-packageel)
+- [Via el-get](#via-el-get)
+- [Gentoo distribution] (#gentoo-distribution)
+- [Manual](#manual)
+- [Emacs Prelude](#emacs-prelude)
+- [Emacs Live](#emacs-live)
+
 ### Prerequisites
 
 You'll need to have Emacs installed (preferably the latest stable
