@@ -39,6 +39,8 @@ maintained repos -
 [MELPA Stable](http://melpa-stable.milkbox.net) and
 [MELPA](http://melpa.milkbox.net).
 
+Be aware that at the time of this writing neither of these repositories have TLS enabled, and installing packages from them cannot be done securely.
+
 You can install `CIDER` with the following command:
 
 <kbd>M-x package-install [RET] cider [RET]</kbd>
